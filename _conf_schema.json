@@ -1,0 +1,29 @@
+{
+  "mdx_dicts": {
+    "description": "词典配置列表，每项包含 name（显示名）和 path（.mdx 文件路径或所在目录）",
+    "type": "list",
+    "hint": "path 可以是绝对路径或相对于 AstrBot data 目录的相对路径。若指向目录，会自动搜索目录下第一个 .mdx 文件。",
+    "default": [
+      {
+        "name": "日汉双解",
+        "path": "dist/nihann"
+      },
+      {
+        "name": "小学馆日日",
+        "path": "dist/syogakukan"
+      }
+    ]
+  },
+  "max_def_length": {
+    "description": "每条释义最大字符数（超出截断）",
+    "type": "int",
+    "hint": "避免单条释义太长。建议 400~1200。",
+    "default": 800
+  },
+  "show_dict_name": {
+    "description": "是否在结果中显示词典名称",
+    "type": "bool",
+    "hint": "开启后每条结果前显示【词典名】前缀。",
+    "default": true
+  }
+}

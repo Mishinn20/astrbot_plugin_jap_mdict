@@ -1,0 +1,5 @@
+name: jap_mdict
+desc: 基于本地 MDX 词典文件的高性能日语双轨查词插件。支持手动 AI 专家模式 (/da)。
+version: 0.4.2
+author: shijinkarusui
+config_schema: _conf_schema.json
